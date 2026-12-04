@@ -1,0 +1,13 @@
+h1 {
+    color: #00008B
+}
+
+p {
+    font-size: 16;
+}
+
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}

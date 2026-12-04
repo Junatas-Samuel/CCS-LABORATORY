@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: navy;
+}
+
+#page-title {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+h2,
+h3 {
+  letter-spacing: 0.5px;
+  color: #1e3a8a;
+}
+
+.card {
+  background-color: #eeeeee;
+  padding: 15px;
+  margin: 10px;
+  border: 1px solid #bdbdbd;
+}
+
+.card p {
+  color: #444444;
+}
+
+.highlight-text {
+  color: #0f766e;
+}
